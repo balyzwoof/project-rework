@@ -1,0 +1,1 @@
+This is a small fan-made game I made back in 2025. Now I am remaking the whole game with new features including the one with the assets not stored inside the file rather than reading the images from this github repo.
